@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Haoyu Liu (Liam) 👋
 
-<!--
-**haoyuliu1007/haoyuliu1007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Automation undergrad at South-Central Minzu University (Wuhan, China) · PLC Lab Lead · Siemens Student Ambassador
 
-Here are some ideas to get you started:
+I build at the intersection of industrial automation and AI — PLC control systems on one side, computer vision and front-end engineering on the other.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🏆 Awards
+- 🥈 National Finals Silver — 14th China Industrial Intelligence Challenge
+- 🥇 First Prize (Hubei) — 2025 Mathematical Modeling Contest
+- 🥈 Second Prize (Central China) — 2026 Siemens Cup Industrial Automation Challenge
+- 🥈 Second Prize (Provincial) — 2026 Industrial Collaborative Robot & Digital Twin Competition
+- 🥇 First Prize — Challenge Cup Entrepreneurship Plan (School of Management)
+
+## 🛠 Stack
+Siemens TIA Portal (SCL / LAD) · Python · PyTorch · MATLAB · React · TypeScript · Tailwind CSS
+
+📍 Wuhan, China · 🐦 X: @liuhaoyu200595
