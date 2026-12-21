@@ -7,6 +7,7 @@ I build at the intersection of industrial automation and AI — PLC control syst
 ## 🤝 Roles
 - Siemens Student Ambassador (since Dec 2026)
 - PLC Lab Lead, South-Central Minzu University
+- DataCamp Donates Partner Lead, PLC Laboratory (30 Premium licenses secured for lab members)
 
 ## 🏆 Awards
 - 🥈 National Finals Silver — 14th China Industrial Intelligence Challenge
